@@ -129,7 +129,28 @@
     </div>
   </div>
 
-  <main id="main-content"></main>
+  <main id="main-content">
+    <!-- Municipal Hero Banner (Phase 1.5) -->
+    <section id="top" class="home-hero-v2" aria-label="Welcome to San Fabian, Pangasinan">
+      <div class="hero-landmark-bg" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <span class="hero-pill" data-i18n="hero_pill">Independent Civic Portal · PSGC 0105533000 · ZIP 2433</span>
+        <h1 data-i18n="hero_title">Welcome to San Fabian, Pangasinan</h1>
+        <p class="hero-subtitle" data-i18n="hero_subtitle">
+          Open public data, 34-barangay explorer, budget transparency, DPWH projects, live Lingayen Gulf weather radar, and verified emergency hotlines.
+        </p>
+        <form id="hero-search-form" class="hero-search-form" role="search">
+          <label class="skip-link" for="hero-search-input">Search San Fabian portal</label>
+          <input id="hero-search-input" class="hero-search-input" type="search" placeholder="Search barangays, services, officials..." data-i18n-placeholder="search_placeholder" autocomplete="off" />
+          <button type="submit" class="btn btn--primary">Search</button>
+        </form>
+        <div class="hero-ctas">
+          <a href="#municipal-services-gateway" class="btn btn--primary" data-i18n="hero_cta_services">Explore Citizen Services</a>
+          <a href="#transparency" class="btn btn--outline-light" data-i18n="hero_cta_transparency">View Transparency Dashboard</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <!-- Global Search Modal (Ctrl+K) -->
   <div id="search-modal-overlay" class="search-modal-overlay" role="dialog" aria-modal="true" aria-label="Search BetterSanFabian" hidden>

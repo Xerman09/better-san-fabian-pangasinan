@@ -173,6 +173,15 @@
 
     window.openGlobalSearch = openModal;
 
+    const heroForm = document.getElementById('hero-search-form');
+    const heroInput = document.getElementById('hero-search-input');
+    if (heroForm && heroInput) {
+      heroForm.addEventListener('submit', e => {
+        e.preventDefault();
+        openModal(heroInput.value);
+      });
+    }
+
     triggers.forEach(btn => btn.addEventListener('click', () => openModal('')));
     if (closeBtn) closeBtn.addEventListener('click', closeModal);
     overlay.addEventListener('click', e => {
