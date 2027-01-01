@@ -1,0 +1,17 @@
+{
+  "name": "bettersanfabian",
+  "version": "1.0.0",
+  "description": "BetterSanFabian — Independent, volunteer-led open civic information portal for the Municipality of San Fabian, Pangasinan.",
+  "homepage": "https://bettersanfabian.org",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Xerman09/better-san-fabian-pangasinan.git"
+  },
+  "license": "MIT",
+  "scripts": {
+    "verify": "node scripts/verify-pr-gate.js",
+    "generate:logo": "node scripts/generate_sanfabian_pangasinan_logo.js",
+    "sync:news": "node scripts/sync-sanfabian-pangasinan-news.js",
+    "sync:seo": "node scripts/sync-seo-domain.js https://bettersanfabian.org"
+  }
+}
