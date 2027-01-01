@@ -754,6 +754,73 @@
     </section>
   </main>
 
+  <!-- Site Footer (Phase 4.6) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/images/logo/logo-wordmark-dark.svg" alt="BetterSanFabian — San Fabian, Pangasinan" width="210" height="45" style="margin-bottom:0.85rem;" />
+          <p style="margin:0; color:#94a3b8;">
+            An independent, volunteer-led open civic portal for <strong>San Fabian residents</strong> and visitors. Not an official LGU website.
+          </p>
+        </div>
+        <div>
+          <h3 style="color:#ffffff; font-size:0.92rem; margin:0 0 0.65rem;">Quick Sections</h3>
+          <ul style="list-style:none; padding:0; margin:0; display:grid; gap:0.35rem;">
+            <li><a href="#about-sanfabian">About San Fabian</a></li>
+            <li><a href="#municipal-services-gateway">Citizen Services</a></li>
+            <li><a href="#transparency">Transparency Dashboard</a></li>
+            <li><a href="#explore-by-barangay">34 Barangays Map</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 style="color:#ffffff; font-size:0.92rem; margin:0 0 0.65rem;">Official Portals</h3>
+          <ul style="list-style:none; padding:0; margin:0; display:grid; gap:0.35rem;">
+            <li><a href="https://www.sanfabian.gov.ph" target="_blank" rel="noopener noreferrer">LGU San Fabian</a></li>
+            <li><a href="https://www.pangasinan.gov.ph" target="_blank" rel="noopener noreferrer">Province of Pangasinan</a></li>
+            <li><a href="https://www.coa.gov.ph" target="_blank" rel="noopener noreferrer">Commission on Audit (COA)</a></li>
+            <li><a href="https://notices.philgeps.gov.ph/" target="_blank" rel="noopener noreferrer">PhilGEPS</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 style="color:#ffffff; font-size:0.92rem; margin:0 0 0.65rem;">Emergency</h3>
+          <ul style="list-style:none; padding:0; margin:0; display:grid; gap:0.35rem;">
+            <li><a href="tel:911">National Emergency: 911</a></li>
+            <li><a href="tel:+63756363664">PNP: (075) 636-3664</a></li>
+            <li><a href="tel:+63755114606">BFP: (075) 511-4606</a></li>
+            <li><a href="tel:+63756007333">DECORP: (075) 600-7333</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>BetterSanFabian (<code>bettersanfabian.org</code>) · PSGC 0105533000 · ZIP 2433</span>
+        <span>Open Civic Data · MIT License · Cost to San Fabian taxpayers: ₱0</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Volunteer Modal (#vol-popup-overlay) -->
+  <div id="vol-popup-overlay" class="vol-popup-overlay" role="dialog" aria-modal="true" aria-label="Volunteer for BetterSanFabian" hidden>
+    <div class="vol-popup-card">
+      <h3 style="margin:0 0 0.5rem; font-family:var(--font-display);">Volunteer with BetterSanFabian</h3>
+      <p class="section-subtitle" style="margin-bottom:1rem;">
+        Built by and for <strong>San Fabian residents</strong>. Help us verify barangay records, DPWH awards, and public advisories via GitHub pull requests or email.
+      </p>
+      <div style="display:flex; gap:0.65rem; flex-wrap:wrap;">
+        <a class="btn btn--navy" href="mailto:volunteer@bettersanfabian.org">volunteer@bettersanfabian.org</a>
+        <a class="btn btn--outline" href="https://github.com/Xerman09/better-san-fabian-pangasinan" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+        <button type="button" id="vol-popup-close" class="tab-btn" style="margin-left:auto;">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Accessibility Bar -->
+  <div class="a11y-bar" role="region" aria-label="Accessibility Controls">
+    <button type="button" id="a11y-large-text" class="a11y-btn" aria-pressed="false" title="Toggle larger text">A+</button>
+    <button type="button" id="a11y-contrast" class="a11y-btn" aria-pressed="false" title="Toggle high contrast">Contrast</button>
+    <button type="button" id="a11y-reset" class="a11y-btn" title="Reset accessibility settings">Reset</button>
+  </div>
+
   <!-- Global Search Modal (Ctrl+K) -->
   <div id="search-modal-overlay" class="search-modal-overlay" role="dialog" aria-modal="true" aria-label="Search BetterSanFabian" hidden>
     <div class="search-modal">
@@ -778,5 +845,7 @@
   <script src="assets/js/landmarks-filter.js" defer></script>
   <script src="assets/js/news-headlines.js" defer></script>
   <script src="assets/js/fb-feed.js" defer></script>
+  <script src="assets/js/human-check.js" defer></script>
+  <script src="assets/js/accessibility-bar.js" defer></script>
 </body>
 </html>
