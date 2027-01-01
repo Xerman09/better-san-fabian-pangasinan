@@ -286,6 +286,105 @@
         </div>
       </div>
     </section>
+
+    <!-- Transparency Dashboard: Budget, Contracts, DPWH & COA (Phase 2.5) -->
+    <section id="transparency" class="section section--alt transparency-dashboard-section" aria-labelledby="transparency-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Open Public Finance &amp; Audit</span>
+          <h2 id="transparency-heading" class="section-title" data-i18n="transparency_title">Transparency Dashboard</h2>
+          <p class="section-subtitle">
+            Verified fiscal records for <strong>LGU San Fabian</strong>, <strong>San Fabian Water District</strong>, and <strong>34 Component Barangays</strong> from BLGF, COA, Sangguniang Panlalawigan of Pangasinan, and DPWH Pangasinan 2nd DEO.
+          </p>
+        </div>
+
+        <div class="grid-5" style="margin-bottom:1.5rem;">
+          <article class="stat-card">
+            <div class="stat-value tabular-nums">₱395.87M</div>
+            <div class="stat-label">CY 2026 Annual Budget</div>
+            <div class="stat-source">₱395,865,000.00 · Pangasinan SP Res. 473-2026</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-value tabular-nums">₱371.2M</div>
+            <div class="stat-label">CY 2024 Revenue</div>
+            <div class="stat-source">BLGF / COA CY 2024 SRE</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-value tabular-nums">₱330.3M</div>
+            <div class="stat-label">CY 2024 Expenditure</div>
+            <div class="stat-source">BLGF CY 2024 (COA Expenses: ₱324.6M)</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-value tabular-nums">₱1,158M</div>
+            <div class="stat-label">Total Assets (2024)</div>
+            <div class="stat-source">COA CY 2024 Annual Financial Report</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-value tabular-nums">₱166.0M</div>
+            <div class="stat-label">Total Liabilities (2024)</div>
+            <div class="stat-source">Net Equity: ₱991.8M · CY 2025 Budget: ₱349.84M</div>
+          </article>
+        </div>
+
+        <div class="tabs-bar" role="tablist" aria-label="Transparency sections">
+          <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-transparency-tab="budget">Budgets &amp; Procurement</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-transparency-tab="dpwh">DPWH Pangasinan 2nd DEO Map</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-transparency-tab="coa">COA Audit Reports</button>
+        </div>
+
+        <div class="tab-panel" data-transparency-panel="budget">
+          <div class="grid-3">
+            <article class="card">
+              <h3>CY 2026 Annual Budget</h3>
+              <p class="section-subtitle"><strong>₱395,865,000.00</strong> declared operative in its entirety under Sangguniang Panlalawigan Provincial Resolution No. <strong>473-2026</strong> (April 20, 2026).</p>
+              <p style="margin-top:0.75rem;"><a href="https://www.pangasinan.gov.ph/issuances/declaring-the-annual-budget-for-calendar-year-2026-of-san-fabian-pangasinan-involving-a-total-appropriations-of-p395865000-00-operative-in-its-entirety/" target="_blank" rel="noopener noreferrer">View SP Res. 473-2026 &rarr;</a></p>
+            </article>
+            <article class="card">
+              <h3>CY 2025 Annual Budget</h3>
+              <p class="section-subtitle"><strong>₱349,835,000.00</strong> declared operative under Sangguniang Panlalawigan Provincial Resolution No. <strong>317-2025</strong> (March 3, 2025).</p>
+              <p style="margin-top:0.75rem;"><a href="https://www.pangasinan.gov.ph" target="_blank" rel="noopener noreferrer">Pangasinan SP Issuances &rarr;</a></p>
+            </article>
+            <article class="card">
+              <h3>PhilGEPS &amp; Full Disclosure</h3>
+              <p class="section-subtitle">Verify municipal bid notices, contract awards, and Full Disclosure Policy (FDP) postings directly on official government portals.</p>
+              <p style="margin-top:0.75rem;">
+                <a href="https://notices.philgeps.gov.ph/" target="_blank" rel="noopener noreferrer">PhilGEPS Open Notices &rarr;</a><br />
+                <a href="https://www.sanfabian.gov.ph" target="_blank" rel="noopener noreferrer">LGU San Fabian Portal &rarr;</a>
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <div class="tab-panel" data-transparency-panel="dpwh" hidden>
+          <p class="section-subtitle" style="margin-bottom:0.85rem;">
+            Showing strictly municipality-verified <strong>DPWH Pangasinan 2nd DEO</strong> contracts explicitly naming <strong>San Fabian, Pangasinan</strong> (Guardrail G1). Click any contract to focus its location on the map.
+          </p>
+          <div class="dpwh-explorer">
+            <div id="dpwh-contract-list" class="dpwh-list"></div>
+            <div id="dpwh-leaflet-map" class="leaflet-box" aria-label="DPWH San Fabian Infrastructure Map"></div>
+          </div>
+        </div>
+
+        <div class="tab-panel" data-transparency-panel="coa" hidden>
+          <div class="grid-2">
+            <details class="card" open>
+              <summary style="font-weight:800; cursor:pointer;">Municipality of San Fabian — Annual Audit Reports (COA)</summary>
+              <p class="section-subtitle" style="margin-top:0.65rem;">
+                Access official Commission on Audit (COA) Annual Audit Reports under <em>Region I &rarr; Pangasinan &rarr; Municipalities &rarr; San Fabian</em>.
+              </p>
+              <p style="margin-top:0.75rem;"><a href="https://www.coa.gov.ph/reports/annual-audit-reports/" target="_blank" rel="noopener noreferrer">Open COA Annual Audit Reports Portal &rarr;</a></p>
+            </details>
+            <details class="card" open>
+              <summary style="font-weight:800; cursor:pointer;">San Fabian Water District — COA Water District Audits</summary>
+              <p class="section-subtitle" style="margin-top:0.65rem;">
+                Access COA audit reports for Government-Owned and Controlled Corporations (GOCCs) / Local Water Districts in Region I (Pangasinan).
+              </p>
+              <p style="margin-top:0.75rem;"><a href="https://www.coa.gov.ph/reports/annual-audit-reports/" target="_blank" rel="noopener noreferrer">Open COA Water Districts Directory &rarr;</a></p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Global Search Modal (Ctrl+K) -->
@@ -304,5 +403,6 @@
   <script src="assets/js/global-search.js" defer></script>
   <script src="assets/js/translations.js" defer></script>
   <script src="assets/js/info-bar.js" defer></script>
+  <script src="assets/js/transparency-dashboard.js" defer></script>
 </body>
 </html>
