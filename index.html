@@ -120,6 +120,15 @@
     </div>
   </header>
 
+  <!-- Real-Time Info Bar (Phase 1.4) -->
+  <div class="info-bar" aria-label="Live Municipal Conditions">
+    <div class="container info-bar-inner">
+      <span class="info-item"><span class="info-dot" aria-hidden="true"></span><span id="info-weather">San Fabian: Loading weather...</span></span>
+      <span class="info-item tabular-nums" id="info-pht-clock">PHT: Loading...</span>
+      <span class="info-item tabular-nums" id="info-fx">USD/PHP: Loading...</span>
+    </div>
+  </div>
+
   <main id="main-content"></main>
 
   <!-- Global Search Modal (Ctrl+K) -->
@@ -137,5 +146,6 @@
   <script src="assets/js/advisory-banner.js" defer></script>
   <script src="assets/js/global-search.js" defer></script>
   <script src="assets/js/translations.js" defer></script>
+  <script src="assets/js/info-bar.js" defer></script>
 </body>
 </html>
