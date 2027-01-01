@@ -88,10 +88,54 @@
     </div>
   </div>
 
-  <!-- Top Fold Shell (Populated in Phase 1) -->
+  <!-- Header Navbar, Ctrl+K Global Search & EN/FIL/ILO Switcher (Phase 1.3) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="#top" aria-label="BetterSanFabian Home">
+        <img class="brand-logo" src="assets/images/logo/logo-wordmark.svg" alt="BetterSanFabian — San Fabian, Pangasinan" width="188" height="40" />
+      </a>
+      <nav id="main-nav" class="main-nav" aria-label="Primary Navigation">
+        <a href="#about-sanfabian" data-i18n="nav_about">About</a>
+        <a href="#municipal-services-gateway" data-i18n="nav_services">Services</a>
+        <a href="#transparency" data-i18n="nav_transparency">Transparency</a>
+        <a href="#explore-by-barangay" data-i18n="nav_barangays">Barangays</a>
+        <a href="#gis-directory" data-i18n="nav_gis">GIS Map</a>
+        <a href="#weather-map" data-i18n="nav_weather">Weather</a>
+        <a href="#sanfabian-news-section" data-i18n="nav_news">News</a>
+        <a href="#hotlines" data-i18n="nav_hotlines">Hotlines</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="search-trigger" data-open-search aria-label="Open global search">
+          <span aria-hidden="true">&#128269;</span>
+          <span class="search-label">Search</span>
+          <kbd>Ctrl+K</kbd>
+        </button>
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="fil" aria-pressed="false">FIL</button>
+          <button type="button" class="lang-btn" data-lang="ilo" aria-pressed="false">ILO</button>
+        </div>
+        <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
   <main id="main-content"></main>
+
+  <!-- Global Search Modal (Ctrl+K) -->
+  <div id="search-modal-overlay" class="search-modal-overlay" role="dialog" aria-modal="true" aria-label="Search BetterSanFabian" hidden>
+    <div class="search-modal">
+      <div class="search-modal-header">
+        <input type="search" id="search-modal-input" class="search-modal-input" placeholder="Search barangays, services, officials..." data-i18n-placeholder="search_placeholder" autocomplete="off" />
+        <button type="button" id="search-modal-close" class="tab-btn" aria-label="Close search">Esc</button>
+      </div>
+      <div id="search-results-list" class="search-results-list"></div>
+    </div>
+  </div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
   <script src="assets/js/advisory-banner.js" defer></script>
+  <script src="assets/js/global-search.js" defer></script>
+  <script src="assets/js/translations.js" defer></script>
 </body>
 </html>
