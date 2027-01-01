@@ -587,6 +587,28 @@
         <div id="news-headlines-grid" class="grid-3"></div>
       </div>
     </section>
+
+    <!-- Official LGU Facebook Feed (Phase 4.2) -->
+    <section id="lgu-updates" class="section home-fb-section" aria-labelledby="fb-heading">
+      <div class="container">
+        <div class="grid-2" style="align-items:center;">
+          <div>
+            <span class="section-eyebrow">Official Municipal Announcements</span>
+            <h2 id="fb-heading" class="section-title">LGU San Fabian Official Social Feed</h2>
+            <p class="section-subtitle" style="margin-bottom:1.25rem;">
+              Follow official municipal advisories, class suspensions, public hearings, and community updates directly from the Local Government Unit of San Fabian, Pangasinan.
+            </p>
+            <div style="display:flex; gap:0.65rem; flex-wrap:wrap;">
+              <a class="btn btn--navy" href="https://www.facebook.com/LGUSanFabianPangasinan" target="_blank" rel="noopener noreferrer">Open Official Facebook Page</a>
+              <a class="btn btn--outline" href="https://www.sanfabian.gov.ph" target="_blank" rel="noopener noreferrer">Visit sanfabian.gov.ph</a>
+            </div>
+          </div>
+          <div class="card" style="padding:0.75rem; display:flex; justify-content:center; min-height:436px;">
+            <iframe id="lgu-fb-iframe" title="Official LGU San Fabian Facebook Page Feed" width="500" height="420" style="border:none; overflow:hidden; max-width:100%;" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Global Search Modal (Ctrl+K) -->
@@ -612,5 +634,6 @@
   <script src="assets/js/windy-radar.js" defer></script>
   <script src="assets/js/landmarks-filter.js" defer></script>
   <script src="assets/js/news-headlines.js" defer></script>
+  <script src="assets/js/fb-feed.js" defer></script>
 </body>
 </html>
