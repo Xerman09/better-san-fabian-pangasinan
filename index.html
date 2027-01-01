@@ -424,6 +424,42 @@
         <div id="gis-leaflet-map" class="leaflet-box" aria-label="San Fabian Municipal Geospatial Directory Map"></div>
       </div>
     </section>
+
+    <!-- Weather & Interactive Map + Live Typhoon Radar (Phase 3.3) -->
+    <section id="weather-map" class="section weather-map-section" aria-labelledby="weather-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Lingayen Gulf Coastal Monitoring · ZIP 2433</span>
+          <h2 id="weather-heading" class="section-title" data-i18n="weather_title">Weather, Street Map &amp; Live Typhoon Radar</h2>
+          <p class="section-subtitle">
+            Real-time Open-Meteo conditions for San Fabian (<code>16.1224° N, 120.4035° E</code>) paired with OpenStreetMap and Windy live wind/typhoon radar.
+          </p>
+        </div>
+
+        <div class="card" style="margin-bottom:1.25rem; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem;">
+          <div>
+            <div id="weather-card-temp" style="font-family:var(--font-display); font-size:1.5rem; font-weight:800; color:var(--navy);">Loading live weather...</div>
+            <div id="weather-card-meta" class="section-subtitle" style="font-size:0.84rem;">San Fabian, Pangasinan · ZIP 2433 · Coastal Lingayen Gulf</div>
+          </div>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+            <a class="btn btn--outline" href="https://www.google.com/maps/search/?api=1&query=16.1224,120.4035" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+            <a class="btn btn--navy" href="https://www.pagasa.dost.gov.ph/" target="_blank" rel="noopener noreferrer">PAGASA Advisories</a>
+          </div>
+        </div>
+
+        <div class="tabs-bar" role="tablist" aria-label="Map and Radar View">
+          <button type="button" id="tab-street-map" class="tab-btn is-active" role="tab" aria-selected="true">Street Map (OSM)</button>
+          <button type="button" id="tab-windy-radar" class="tab-btn" role="tab" aria-selected="false">Live Typhoon Radar (Windy)</button>
+        </div>
+
+        <div id="panel-street-map">
+          <iframe class="radar-frame" title="OpenStreetMap Street Map of San Fabian, Pangasinan" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=120.3700%2C16.0850%2C120.4900%2C16.2150&amp;layer=mapnik&amp;marker=16.1224%2C120.4035"></iframe>
+        </div>
+        <div id="panel-windy-radar" hidden>
+          <iframe id="windy-radar-iframe" class="radar-frame" title="Windy Live Typhoon and Wind Radar for San Fabian, Pangasinan" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Global Search Modal (Ctrl+K) -->
@@ -445,5 +481,7 @@
   <script src="assets/js/transparency-dashboard.js" defer></script>
   <script src="assets/js/barangay-explorer.js" defer></script>
   <script src="assets/js/gis-explorer.js" defer></script>
+  <script src="assets/js/weather-map.js" defer></script>
+  <script src="assets/js/windy-radar.js" defer></script>
 </body>
 </html>
