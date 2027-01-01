@@ -385,6 +385,29 @@
         </div>
       </div>
     </section>
+
+    <!-- Explore by Barangay: 34-Barangay Voronoi SVG Map (Phase 3.1) -->
+    <section id="explore-by-barangay" class="section" aria-labelledby="barangay-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">PSA 2024 &amp; COMELEC 2025 Exact Totals</span>
+          <h2 id="barangay-heading" class="section-title" data-i18n="barangay_title">Explore by Barangay (34 Barangays)</h2>
+          <p class="section-subtitle">
+            Click any barangay polygon on the Lingayen Gulf Voronoi map or select from the dropdown. Municipal totals locked at <strong>87,714</strong> (PSA 2024), <strong>87,428</strong> (PSA 2020), and <strong>56,888</strong> registered voters (COMELEC May 12, 2025).
+          </p>
+        </div>
+        <div style="margin-bottom:1rem;">
+          <label for="barangay-select" style="font-weight:700; font-size:0.86rem; margin-right:0.5rem;">Jump to Barangay:</label>
+          <select id="barangay-select" style="padding:0.48rem 0.75rem; border:1px solid var(--border); border-radius:8px; font-size:0.9rem;"></select>
+        </div>
+        <div class="barangay-explorer">
+          <div class="barangay-svg-wrap">
+            <svg id="barangay-voronoi-svg" class="barangay-svg" role="img" aria-label="Interactive Voronoi map of the 34 barangays of San Fabian, Pangasinan"></svg>
+          </div>
+          <div id="barangay-detail-panel" class="card" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Global Search Modal (Ctrl+K) -->
@@ -404,5 +427,6 @@
   <script src="assets/js/translations.js" defer></script>
   <script src="assets/js/info-bar.js" defer></script>
   <script src="assets/js/transparency-dashboard.js" defer></script>
+  <script src="assets/js/barangay-explorer.js" defer></script>
 </body>
 </html>
