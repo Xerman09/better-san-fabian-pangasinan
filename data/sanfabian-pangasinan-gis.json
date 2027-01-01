@@ -1,0 +1,152 @@
+{
+  "municipality": "San Fabian, Pangasinan",
+  "psgc": "0105533000",
+  "bbox": [16.08, 16.22, 120.37, 120.49],
+  "center": [16.1350, 120.4180],
+  "boundary": [
+    [16.208, 120.414],
+    [16.206, 120.432],
+    [16.192, 120.464],
+    [16.166, 120.478],
+    [16.146, 120.478],
+    [16.122, 120.456],
+    [16.108, 120.436],
+    [16.092, 120.416],
+    [16.096, 120.394],
+    [16.106, 120.385],
+    [16.125, 120.389],
+    [16.148, 120.396],
+    [16.178, 120.408],
+    [16.208, 120.414]
+  ],
+  "pois": [
+    {
+      "name": "San Fabian Municipal Hall & Bulwagan ng Sangguniang Bayan",
+      "category": "Municipal Gov",
+      "barangay": "Brgy. Poblacion",
+      "address": "Alvear Street, Brgy. Poblacion, San Fabian, Pangasinan 2433",
+      "lat": 16.1224,
+      "lon": 120.4035
+    },
+    {
+      "name": "BFP San Fabian Fire Station",
+      "category": "Municipal Gov",
+      "barangay": "Brgy. Poblacion",
+      "address": "Alvear Street, Brgy. Poblacion · Tel: (075) 511-4606",
+      "lat": 16.1230,
+      "lon": 120.4030
+    },
+    {
+      "name": "PNP San Fabian Municipal Police Station",
+      "category": "Municipal Gov",
+      "barangay": "Brgy. Poblacion",
+      "address": "Brgy. Poblacion · Tel: (075) 636-3664",
+      "lat": 16.1220,
+      "lon": 120.4031
+    },
+    {
+      "name": "San Fabian Public Market",
+      "category": "Municipal Gov",
+      "barangay": "Brgy. Poblacion",
+      "address": "Rizal Street, Brgy. Poblacion, San Fabian, Pangasinan",
+      "lat": 16.1215,
+      "lon": 120.4042
+    },
+    {
+      "name": "Barangay Cayanga Hall & Corridor",
+      "category": "Barangay",
+      "barangay": "Brgy. Cayanga",
+      "address": "Pangasinan–La Union Road, Brgy. Cayanga (Pop. 2024: 4,797)",
+      "lat": 16.1120,
+      "lon": 120.3960
+    },
+    {
+      "name": "Barangay Rabon Coastal Hub",
+      "category": "Barangay",
+      "barangay": "Brgy. Rabon",
+      "address": "Northernmost coastal barangay bordering La Union (Pop. 2024: 2,713)",
+      "lat": 16.2016,
+      "lon": 120.4218
+    },
+    {
+      "name": "San Fabian Rural Health Unit (RHU I)",
+      "category": "Health / Clinic",
+      "barangay": "Brgy. Poblacion",
+      "address": "Municipal Health Office, Brgy. Poblacion · Tel: (075) 511-3593",
+      "lat": 16.1221,
+      "lon": 120.4038
+    },
+    {
+      "name": "San Fabian Rural Health Unit II (Animal Bite Package Provider)",
+      "category": "Health / Clinic",
+      "barangay": "Brgy. Mabilao",
+      "address": "PhilHealth-accredited ABPP Facility, Brgy. Mabilao, San Fabian",
+      "lat": 16.1612,
+      "lon": 120.4335
+    },
+    {
+      "name": "San Fabian National High School",
+      "category": "Schools",
+      "barangay": "Brgy. Nibaliw East",
+      "address": "Brgy. Nibaliw East · DepEd SDO Pangasinan II · Tel: (075) 511-4465",
+      "lat": 16.1272,
+      "lon": 120.4005
+    },
+    {
+      "name": "Ambalangan Dalin National High School",
+      "category": "Schools",
+      "barangay": "Brgy. Ambalangan-Dalin",
+      "address": "Brgy. Ambalangan-Dalin · DepEd SDO Pangasinan II",
+      "lat": 16.1560,
+      "lon": 120.4640
+    },
+    {
+      "name": "Anonang National High School",
+      "category": "Schools",
+      "barangay": "Brgy. Anonang",
+      "address": "Brgy. Anonang · DepEd SDO Pangasinan II",
+      "lat": 16.1420,
+      "lon": 120.4220
+    },
+    {
+      "name": "Binday National High School",
+      "category": "Schools",
+      "barangay": "Brgy. Binday",
+      "address": "Brgy. Binday · DepEd SDO Pangasinan II",
+      "lat": 16.1640,
+      "lon": 120.4620
+    },
+    {
+      "name": "Mabilao National High School",
+      "category": "Schools",
+      "barangay": "Brgy. Mabilao",
+      "address": "Brgy. Mabilao · DepEd SDO Pangasinan II",
+      "lat": 16.1620,
+      "lon": 120.4350
+    },
+    {
+      "name": "San Fabian Integrated School SPED Center",
+      "category": "Schools",
+      "barangay": "Brgy. Mabilao",
+      "address": "Mabilao–Inmalog Sur Road, Brgy. Mabilao · DepEd SDO Pangasinan II",
+      "lat": 16.1695,
+      "lon": 120.4465
+    },
+    {
+      "name": "St. Fabian, Pope and Martyr Parish Church",
+      "category": "Landmarks",
+      "barangay": "Brgy. Poblacion",
+      "address": "Brgy. Poblacion · Archdiocese of Lingayen-Dagupan (Founded 1717)",
+      "lat": 16.1205,
+      "lon": 120.4021
+    },
+    {
+      "name": "San Fabian White & Blue Beaches (WWII Lingayen Gulf Landing Zones)",
+      "category": "Landmarks",
+      "barangay": "Brgy. Nibaliw Vidal",
+      "address": "Lingayen Gulf Coastline, Brgy. Nibaliw Vidal, San Fabian, Pangasinan",
+      "lat": 16.1285,
+      "lon": 120.3910
+    }
+  ]
+}
